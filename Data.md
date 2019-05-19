@@ -32,6 +32,7 @@ msgSender:
 ## service monitoring
 
 ping of IP of each school - once per hour -> bool : log in contract or db
+lite.ip2location.com has all IP addresses in Africa. Need just the ones that are schools. 
 
-wireshark - count requests per school per day
+wireshark - count requests per school per day. Has to be installed on one computer in each school, and set to send filtered reports to a server.
 
