@@ -1,5 +1,3 @@
-We want to connect every kid in the world to the best services the internet has to offer and in order to do that we need to connect every school in the world to an appropriate supply of gigabytes. We need to figure out how to pay for that connectivity and account for those payments in a fair and transparent manner. We need a blockchain based system for dynamic load balancing, accounting and arbitrage across multiple different chains of value from connectivity to energy to IOT sensors in the schools to create new economies and make this effort self-sustaining. Systems exist for doing this type of monitoring in the fields of connectivity and electricity but they are mostly built for more wealthy and well-connected environments.
-
 This particular bounty is to create the code and user-interfaces for applying distributed ledger technologies to disconnected, rural and resource-poor environments.
 https://www.unicef.org/innovation/stories/trip-amazonas
 https://www.unicef.org/innovation/Magicbox/school-connectivity-kyrgyz-republic
